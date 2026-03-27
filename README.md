@@ -352,7 +352,3 @@ Built with:
 - **Three.js** - 3D graphics library
 - **React Three Fiber** - React renderer for Three.js
 - **Tailwind CSS** - Utility-first CSS
-
----
-
-**Happy Cubing! 🎲**
